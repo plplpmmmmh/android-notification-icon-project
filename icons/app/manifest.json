@@ -13,6 +13,20 @@
     "overlay": false,
     "contributors": "fankes"
   },
+  "io.github.artifical0.huaweipods.coloros": {
+    "label": "HuaweiPods ColorOS",
+    "format": "png",
+    "color": "#9AAADD",
+    "overlay": false,
+    "contributors": "fankes"
+  },
+  "cc.csxcl.fkcoloros": {
+    "label": "FKColorOS",
+    "format": "png",
+    "color": "#62AFC1",
+    "overlay": false,
+    "contributors": "fankes"
+  },
   "com.tencent.mm": {
     "label": {
       "en": "WeChat",
