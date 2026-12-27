@@ -283,7 +283,7 @@
   "com.taobao.idlefish": {
     "label": "闲鱼",
     "format": "png",
-    "color": "#FFE610",
+    "color": "#fee50f",
     "overlay": false,
     "contributors": "PedroZ, fankes"
   },
