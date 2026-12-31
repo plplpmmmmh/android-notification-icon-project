@@ -19,7 +19,35 @@
     "color": "#4285F4",
     "overlay": false,
     "contributors": "fankes"
+  },"com.synology.projectkailash": {
+    "label": "Photos",
+    "format": "png",
+    "color": "#FF6F62",
+    "overlay": false,
+    "contributors": "fankes"
   },
+ "com.synology.dsvideo": {
+    "label": "DS Video",
+    "format": "png",
+    "color": "#E83138",
+    "overlay": false,
+    "contributors": "fankes"
+  },
+ "com.synology.dsnote": {
+    "label": "DS Note",
+    "format": "png",
+    "color": "#1EB5ED",
+    "overlay": false,
+    "contributors": "fankes"
+  },
+ "com.synology.DSfile": {
+    "label": "DS File",
+    "format": "png",
+    "color": "#FEAE0A",
+    "overlay": false,
+    "contributors": "fankes"
+  },
+ 
   "io.github.artifical0.huaweipods.coloros": {
     "label": "HuaweiPods ColorOS",
     "format": "png",
