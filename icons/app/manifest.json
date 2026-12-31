@@ -13,6 +13,13 @@
     "overlay": false,
     "contributors": "fankes"
   },
+  "io.github.mangi.eta": {
+    "label": "Eta",
+    "format": "png",
+    "color": "#4285F4",
+    "overlay": false,
+    "contributors": "fankes"
+  },
   "io.github.artifical0.huaweipods.coloros": {
     "label": "HuaweiPods ColorOS",
     "format": "png",
